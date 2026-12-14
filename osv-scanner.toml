@@ -24,3 +24,24 @@ reason = "no fixed braces release; dev-only via the cem analyzer, which expands 
 id = "GHSA-rj75-hqrm-r3gf"
 ignoreUntil = 2027-01-15
 reason = "fix needs postcss-selector-parser 7, outside expressive-code's postcss-nested ^6 range; docs build parses only plugin-registered styles"
+
+# css-what is fixed only in 8.1.0. It arrives through svgo 4.1.0 (latest), which
+# requires css-what ^7 and css-select ^6. svgo arrives through astro 7 in
+# apps/docs. astro calls svgo only through the opt-in svgoOptimizer export, and
+# no config in this repo sets it, so css-what parses no selector here.
+#
+# Delete when an svgo release moves to css-what >= 8.1.0.
+[[IgnoredVulns]]
+id = "GHSA-2xp8-p559-r942"
+ignoreUntil = 2027-01-15
+reason = "fix needs css-what 8.1.0, outside svgo 4.1.0's ^7 range; astro's opt-in svgoOptimizer is not configured, so svgo never runs"
+
+[[IgnoredVulns]]
+id = "GHSA-4x64-245j-54h4"
+ignoreUntil = 2027-01-15
+reason = "fix needs css-what 8.1.0, outside svgo 4.1.0's ^7 range; astro's opt-in svgoOptimizer is not configured, so svgo never runs"
+
+[[IgnoredVulns]]
+id = "GHSA-9j36-46c5-8qff"
+ignoreUntil = 2027-01-15
+reason = "fix needs css-what 8.1.0, outside svgo 4.1.0's ^7 range; astro's opt-in svgoOptimizer is not configured, so svgo never runs"
