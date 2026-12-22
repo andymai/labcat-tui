@@ -11,11 +11,11 @@
     "clean": "rm -rf dist .astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.2",
+    "@astrojs/starlight": "^0.43.3",
     "@labcat/tui": "workspace:^",
     "@labcat/tui-shiki": "workspace:^",
     "@labcat/tui-themes": "workspace:^",
-    "astro": "^7.4.14"
+    "astro": "^7.5.1"
   },
   "devDependencies": {
     "typescript": "^7.0.2"

@@ -23,10 +23,7 @@ interface AnthropicThinkingBlock {
 }
 
 type AnthropicContentBlock =
-  | AnthropicTextBlock
-  | AnthropicToolUseBlock
-  | AnthropicToolResultBlock
-  | AnthropicThinkingBlock;
+  AnthropicTextBlock | AnthropicToolUseBlock | AnthropicToolResultBlock | AnthropicThinkingBlock;
 
 interface AnthropicMessage {
   role: 'user' | 'assistant';
